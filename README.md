@@ -11,5 +11,5 @@ sum(2, 1); // 3
 ## Test
 
 ```bash
-yarn test
+pnpm test
 ```
