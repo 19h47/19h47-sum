@@ -1,5 +1,7 @@
 # @19h47/sum
 
+> **Deprecated.** Use the operator: `x + y`.
+
 **@19h47/sum** is a small module to sum numbers.
 
 ```javascript
