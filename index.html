@@ -44,8 +44,9 @@
 			</div>
 		</div>
 
-		<script type="text/javascript" src="./main.js"></script>
-		<script>
+		<script type="module">
+			import sum from './index.js';
+
 			const $augend = document.querySelector('.js-augend');
 			const $addend = document.querySelector('.js-addend');
 			const $sum = document.querySelector('.js-sum');
@@ -54,14 +55,14 @@
 				const augend = parseInt(event.target.value, 10);
 				const addend = parseInt($addend.value, 10);
 
-				$sum.value = sum.default(augend, addend);
+				$sum.value = sum(augend, addend);
 			});
 
 			$addend.addEventListener('input', event => {
 				const addend = parseInt(event.target.value, 10);
 				const augend = parseInt($augend.value, 10);
 
-				$sum.value = sum.default(augend, addend);
+				$sum.value = sum(augend, addend);
 			});
 		</script>
 	</body>
